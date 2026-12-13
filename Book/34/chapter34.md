@@ -188,7 +188,7 @@ echo "'$foo' is ${#foo} characters long."
 'This string is long.' is 20 characters long.
 ```
 
-اگر parameter برابر **@** یا ***** باشد، تعداد پارامترهای موضعی برگردانده می‌شود.
+اگر parameter برابر **`@`** یا **`*`** باشد، تعداد پارامترهای موضعی برگردانده می‌شود.
 
 ---
 
